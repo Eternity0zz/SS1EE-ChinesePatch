@@ -1,4 +1,4 @@
-# 《网络奇兵：增强版》简体中文AI汉化
+# 《网络奇兵：增强版》AI简中汉化
 
 适用于 System Shock: Enhanced Edition 的 Steam Windows 64位版。
 
