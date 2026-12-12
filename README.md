@@ -8,7 +8,7 @@
 
 在本仓库 Releases 页面下载 SS1EE_ChinesePatch_v1.0.zip。
 
-蓝奏云下载：【https://wwbrn.lanzout.com/iAO9l4i6ioef  密码:0451】
+蓝奏云下载：【https://wwbrn.lanzout.com/iePkA4jgwo7i 密码:0451】
 
 ## 安装
 
