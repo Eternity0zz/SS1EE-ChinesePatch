@@ -1,20 +1,20 @@
 # 《网络奇兵：增强版》AI简中汉化
 
-适用于 System Shock: Enhanced Edition 的 Steam Windows 64位版。
-
 包含菜单、物品、日志、邮件、游戏提示及墙牌等文本汉化，并提供中文字体和排版修复。
 
 ## 下载
 
-在本仓库 Releases 页面下载 SS1EE_ChinesePatch_v1.0.zip。
+在本仓库 Releases 页面下载 SS1EE_ChinesePatch_v1.3.zip。
 
-蓝奏云下载：【https://wwbrn.lanzout.com/iePkA4jgwo7i 密码:0451】
+蓝奏云下载：
+Steam版：https://wwbrn.lanzout.com/io3ig4k2sj1a 密码:0451
+GOG版：https://wwbrn.lanzout.com/io3ig4k2sj1a 密码:0451
 
 ## 安装
 
 1. 退出游戏，将压缩包内全部文件解压到游戏目录，与 sekhmet_x64.exe 放在同一级。
 2. 双击“安装汉化.bat”，等待完成。
-3. 从Steam启动游戏，在 Options → Language 中选择简体中文。
+3. 正常启动游戏，在 Options → Language 中选择简体中文。
 
 ## 更新与卸载
 
