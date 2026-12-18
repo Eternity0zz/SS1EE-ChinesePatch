@@ -7,8 +7,8 @@
 在本仓库 Releases 页面下载 SS1EE_ChinesePatch_v1.3.zip。
 
 蓝奏云下载：
-Steam版：https://wwbrn.lanzout.com/io3ig4k2sj1a 密码:0451
-GOG版：https://wwbrn.lanzout.com/io3ig4k2sj1a 密码:0451
+- Steam版：https://wwbrn.lanzout.com/io3ig4k2sj1a 密码:0451
+- GOG版：https://wwbrn.lanzout.com/io3ig4k2sj1a 密码:0451
 
 ## 安装
 
